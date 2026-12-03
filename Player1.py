@@ -5,6 +5,7 @@
 #
 # This file contains the code for Player 1 in a Tic-Tac-Toe game. It is intentionally not simplified or generalized to
 # attempt to avoid merge conflicts between the partners.
+from pickle import TRUE
 import random
 
 def getValue( board, position ):
@@ -35,7 +36,11 @@ def getMove(board):
     """
     
     # Example of checking for a win in the top row.
-    if ( getValue( board, 1 ) == "X" and getValue( board, 2 ) == "X" and getValue( board, 3 ) == " " ):
-        return 3
+    # This is a placeholder. Replace this line with your code.
+    print("Please enter a number from 1-9 to place an X.")
+    while True:
+        place_x = int(input())
 
-    return random.randint(1, 9) # This is a placeholder. Replace this line with your code.
+        print("Enter Integer")
+        if place_x >= 1 and place_x <= 9:
+            return place_x
